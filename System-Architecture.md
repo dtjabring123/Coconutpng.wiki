@@ -87,9 +87,38 @@ Upon entering the home page, the user can change their details if necessary. The
 To log out, there will be a hyperlink/button which the user can click to do so. After which, they will be redirected to the login page where they will need to log in once again.
 
 ### Development View ###
+This view is concerning the administrative side of the product from the programmer's point of view and is used to see the decomposition of the system into separate components. The presentation layer will be composed of multiple views, however, for the current state of the product, all these views will be identical as their unique functionality has not been integrated just as yet. The current sub-components included are:
+1. Logging into the user's account
+2. Registering as a user
+3. Logging out of the user's account
+4. Changing the user's details
+
+In order to accomplish this, the application layer will provide an interface with each of the subcomponents that allow those functions to be resolved. Each subcomponent in the user interface is connected to an applicable subcomponent within the application layer (controller and model) which will be responsible for implementing the functionality of what is presented to the user. These subcomponents will be the code itself. To keep track of all the changes in the data, a database was needed. The database itself will be split into multiple sub-components that will provide interfaces to all the subcomponents within the application layer component. It is important to see that the user interface has no direct path to the database through a single API. This is a strict rule to follow as we have closed layers in our architecture to ensure the database's security and this is a reason why the hybrid architecture was chosen as the MVC model allows for direct communication between the view and the model.
 
 ### Process View ###
+This view is mainly(and is designed to be) used by system integrators for them to understand the workflow and the interactions present within the system to be. Some things that the integrators can expect to occur are the following: The database is in a state of always-listening, this means that it will always be listening to changes, even in the event that the website is not responsive (to manage this, any functions with calls to the database were designed with the purpose of not making unnecessary calls). The database will then get requests from the backend when it is prompted to retrieve/create/update a file from the database based on user input in the view/presentation layer. Some examples of these inputs are:
+
+1. User logging in
+2. User registering
+3. User logging out
+4. User updating their details
+
+In these scenarios we can expect the following requests to be made from the back-end and their relevant responses to be received from the database:
+
+1. User auth token is returned if they signed in with a viable account
+2. User auth token is returned if their registration is successful
+3. A null auth token is returned by the database to let the back-end know that the user has signed out.
+4. All queries made to the database will return with a "success/failed" indicator to show the backend if the query was successful or not
+
+Due to the separation of the tiers and using an MVC model, the workflow can be designed with the intent of being relatively simple. This would make debugging easier, and the code a lot more readable in terms of third or second-party individuals. Each of these subsystems that have its own workflow work asynchronously without the need to call upon or rely upon other systems. This makes the system quite self-explanatory and modularised resulting in a decrease in complexity and dependencies.
 
 ### Physical View ###
+This view is to be used by the system manager and is used to describe the physical distribution and connection of components of the product. For the current sprint and all future sprints, the website itself will be hosted by Firebase's hosting functionality and the users will be able to access the website through their compatible devices. The clients' device will have a browser in which the application will be run. This browser serves as an Execution Environment Node as the CSS; JavaScript; HTML and React files will be run on this browser. The clients' browser will then generate artifacts which it will send to the Firebase Firestore Database that we have set up to be located in Eastern Europe as it is the closest server to the majority of the client's target audience and thus will reduce any form of communication delays should we have chosen another location. The Firestore Database itself is a distributed database and thus the files are stored at multiple locations to preserve data security. However, when interfacing with the database, all the servers act as a single server which helps with a layer of abstraction. The database will then receive artifacts from the clients' browsers and return artifacts to the client back if it is necessary. 
 
 ### Scenarios ###
+The scenarios for this sprint are identical to the logical view, but just to summarise; in the current sprint, the user can accomplish the following tasks:
+
+1. Login
+2. Register
+3. Log out
+4. Update User Details
