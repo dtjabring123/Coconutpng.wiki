@@ -58,7 +58,7 @@ The reasons for our choice of making use of these languages can be simplified to
 
 4. We can specify the location of the server (Europe-East) which can help reduce the amount of time the user has to wait for a request to be handled.
 
-5. It has hosting functionalities, thus we can be sure that no requests can be made in the case that the site is down.
+5. It has the functionality to host the website, thus we can be sure that no requests can be made in the case that the site is down.
 
 6. Provides additional functionalities that remove a lot of work on the application layer (i.e., user authentication and tracking).
 
@@ -68,6 +68,28 @@ The reasons for our choice of making use of these languages can be simplified to
 ***
 ## 4+1 Architectural View Style ##
 
-This section will be constantly updated along with each sprint in order to display the current state of the architecture. As such, for now the views will be very barebones as there have not been a large amount of requirements from the client.
+This section will be constantly updated along with each sprint in order to display the current state of the architecture. As such, for now, the views will be very barebones as there have not been a large number of requirements from the client.
 
 ### Logical View ###
+This view concerns what a user will be able to experience when dealing with the software product. Currently, the main URL of the website directs the user to the login page. On this page, the user will be presented with the option to log in via their email and password. After logging in, they will be redirected to their homepage which will display their details. Should the user not have an account with the application, they will be able to click a button/link that will take them to the registration page. Upon entering this page, they will need to enter the following details in order to make an account:
+
+1. First name
+2. Last name
+3. Date of birth
+4. ID number
+5. Phone number
+6. Email address
+7. Password
+8. Confirm password (for redundancy checking)
+
+Upon entering the home page, the user can change their details if necessary. The only details that the user will be able to change are restricted to their names; password and phone number. In order to change these details, they would need to enter their id number (which will not be displayed on their home page) as a form of confirmation.
+
+To log out, there will be a hyperlink/button which the user can click to do so. After which, they will be redirected to the login page where they will need to log in once again.
+
+### Development View ###
+
+### Process View ###
+
+### Physical View ###
+
+### Scenarios ###
