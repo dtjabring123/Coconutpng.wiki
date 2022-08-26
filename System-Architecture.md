@@ -22,3 +22,44 @@ After the initial sprint planning with the client, where we heard his vision for
 5. There is a low coupling as the layers/components are not dependent on each other's implementation, but rather on the functionality that they provide.
 
 6. Due to the few closed layers/components, the overall complexity is reduced, as there needs to be a distinct significant amount of processing done at each layer which then prevents the formation of an architectural sinkhole or the possibility of the system drifting into a monolithic system.
+
+Our Hybrid-Architectural style can be described as follows:
+
+1. Presentation Layer or View: This will be used to display the relevant properties of the model to the user. It is comprised of 3 separate views, 1 for each role, with them being: Banned; User, and Moderator. The languages that will be used to accomplish this will be CSS; HTML and React
+
+2. Application Layer: As was noted above, in terms of the MVC model the application layer will be a part of both the model and the controller. This is due to the fact that the model is very heavily based upon data that is fetched from the database (more on that shortly). However, to format the data correctly for said database, a significant amount of preprocessing/postprocessing needs to be done on the data. Due to this the application layer will be responsible for getting the user's input and data from the database and performing the necessary functions on them as needed. The language that was chosen to do so was JavaScript which would extensively use the Node.js package as it would enable communication with the database.
+
+3. Database Layer: This would be responsible for the storage and retrieval of the data from a database and would be found only in the model part of the MVC architecture. In addition to this, some preprocessing will be done in the application layer to add some security to the data. The Database Management System that was chosen to handle these requests was Firebase's Firestore Database.
+
+
+The reasons for our choice of making use of these languages can be simplified to the actions below:
+
+> The reasonings behind HTML; CSS; JavasScript and Node.js are:
+
+1. They are the given standard for software that will provide services that the client requires. The client requires service-providing software, thus it was necessary to use software that would be able to run on the majority of the customer’s target audiences’ devices and should be legacy-compatible with future versions of said languages such that it would not be necessary to constantly refactor the code to keep up with current standards.
+
+2. There are enough resources online that are available for free which will allow us to learn the necessary skills at a fast pace.
+
+3. The combination of the choice of the languages and the DBMS enable all future requirements of the client to be met, or at least for extensions to be easily added which can enable said support.
+
+4. CSS will allow us to use the same style throughout the product thus reducing workload and will make the site more aesthetically pleasing. In addition, there are a bunch of boiler templates that are available to use that will allow us to play around with the UI design of the website.
+
+5. JavaScript will allow us to make static web pages dynamic by being able to incorporate user interaction.
+
+6. React will allow us to compile multiple JavaScript files into one, thus allowing us to use methods from different scripts without having to redefine those methods. In addition, React makes it easy to go from development to design by enabling the creation of components that can be used in UI design.
+
+> Some of the reasons why we chose Firebase's Firestore Database as our DBMS include:
+
+1. It is a NoSQL database thus it is designed to store high volumes of unstructured data and is scalable in terms of the number of requests that it can take at a given time.
+
+2. The documentation related to its development is informative and always up to date.
+
+3. It has a modular parallel design such that multiple different types of requests can be made simultaneously where multiple scattered entries need to be retrieved at the same time.
+
+4. We can specify the location of the server (Europe-East) which can help reduce the amount of time the user has to wait for a request to be handled.
+
+5. It has hosting functionalities, thus we can be sure that no requests can be made in the case that the site is down.
+
+6. Provides additional functionalities that remove a lot of work on the application layer (i.e., user authentication and tracking).
+
+7. Run by Google, thus we can incorporate a common platform into the app and can use their implemented analysis system.
