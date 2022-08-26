@@ -63,3 +63,11 @@ The reasons for our choice of making use of these languages can be simplified to
 6. Provides additional functionalities that remove a lot of work on the application layer (i.e., user authentication and tracking).
 
 7. Run by Google, thus we can incorporate a common platform into the app and can use their implemented analysis system.
+
+
+***
+## 4+1 Architectural View Style ##
+
+This section will be constantly updated along with each sprint in order to display the current state of the architecture. As such, for now the views will be very barebones as there have not been a large amount of requirements from the client.
+
+### Logical View ###
