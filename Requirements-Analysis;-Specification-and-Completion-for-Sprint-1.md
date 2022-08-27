@@ -27,19 +27,19 @@ To differentiate from the previous project, the requirements were broken down in
 2. Tasks:
 
 > Backend/Testing Team:
->> 2.1 Validate user email address (US:1.1)
->> 2.2 Validate user password (should be 6 characters long) (US:1.1)
->> 2.3 If user input is valid use the database method to login (US:1.1)
->> 2.4 If user input is invalid toast an error message for the user (US:1.1)
->> 2.5 Log out user if they are logged in using database method (US:1.2)
->> 2.1 Create the login function using email and password (US: 1.1)
+> > 2.1 Validate user email address (US:1.1)
+> > 2.2 Validate user password (should be 6 characters long) (US:1.1)
+> > 2.3 If user input is valid use the database method to login (US:1.1)
+> > 2.4 If user input is invalid toast an error message for the user (US:1.1)
+> > 2.5 Log out user if they are logged in using database method (US:1.2)
+> > 2.1 Create the login function using email and password (US: 1.1)
 
 > Database Team:
->> 2.1 Create login function using email and password (US: 1.1)
->> 2.2 Create a logout function that changes the AuthState (US: 1.2)
+> > 2.1 Create login function using email and password (US: 1.1)
+> > 2.2 Create a logout function that changes the AuthState (US: 1.2)
 
 > Frontend Team:
->> 2.1
+> > 2.1
 
 3. User Acceptance Tasks
 
