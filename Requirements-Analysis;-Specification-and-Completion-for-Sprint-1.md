@@ -147,12 +147,12 @@ This is one of the requirements that is specific to the front-end team, thus all
 
 The following is the list of all the tasks that the members of each group accomplished, including the tasks that are not related to user stories:
 
-### Database and Admin (Duran)###
+### Database and Admin (Duran) ###
 
 * Duran
 
 
-### Back-End and Testing (Dylan and Yoshailen)###
+### Back-End and Testing (Dylan and Yoshailen) ###
 
 * Dylan
 
@@ -161,6 +161,6 @@ The following is the list of all the tasks that the members of each group accomp
 
 
 
-### Front-End (Nelson)###
+### Front-End (Nelson) ###
 
 * Nelson
