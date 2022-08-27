@@ -22,20 +22,27 @@ To differentiate from the previous project, the requirements were broken down in
 1. User stories:
 
 > 1.1 As a user, I should be able to log into my account so that I have access to my user-specific data and functionalities
+
 > 2.2 As a user, I should be able to log out of my account so that the device no longer has access to my user-specific data
 
 2. Tasks:
 
 > Backend/Testing Team:
 > > 2.1 Validate user email address (US:1.1)
+
 > > 2.2 Validate user password (should be 6 characters long) (US:1.1)
+
 > > 2.3 If user input is valid use the database method to login (US:1.1)
+
 > > 2.4 If user input is invalid toast an error message for the user (US:1.1)
-> > 2.5 Log out user if they are logged in using database method (US:1.2)
+
+> > 2.5 Log out users if they are logged in using the database method (US:1.2)
+
 > > 2.1 Create the login function using email and password (US: 1.1)
 
 > Database Team:
 > > 2.1 Create login function using email and password (US: 1.1)
+
 > > 2.2 Create a logout function that changes the AuthState (US: 1.2)
 
 > Frontend Team:
@@ -44,4 +51,5 @@ To differentiate from the previous project, the requirements were broken down in
 3. User Acceptance Tasks
 
 > 3.1 Given that I am a user, when I log in, then I will have access to all my user-specific data (US: 1.1)
+
 > 3.2 Given that I am a user, when I log out, then the device will no longer have access to the user-specific data or functionality (US: 1.2)
