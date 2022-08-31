@@ -122,3 +122,46 @@ The scenarios for this sprint are identical to the logical view, but just to sum
 2. Register
 3. Log out
 4. Update User Details
+
+## UML Diagrams ##
+
+***
+
+### Logical View ###
+
+Class Diagrams
+
+State Diagrams:
+
+
+***
+
+### Development View ###
+
+Component Diagram
+
+
+***
+
+### Physical View ###
+
+Deployment Diagram
+
+
+
+### Process View ###
+Activity Diagram
+
+
+
+Sequence Diagram
+
+
+***
+### Scenarios ###
+
+Use Case Diagram
+
+![Scenario_Diagram](https://user-images.githubusercontent.com/92608156/187684890-d5b5cf64-4a37-408a-ae25-d52e5965e0c2.PNG)
+
+
