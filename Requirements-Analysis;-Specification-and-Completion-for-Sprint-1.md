@@ -38,15 +38,15 @@ To differentiate from the previous project, the requirements were broken down in
 
 > > 2.5 Log out users if they are logged in using the database method (US:1.2)
 
-> > 2.6 Create the login function using email and password (US: 1.1)
-
 > Database Team:
 > > 2.1 Create login function using email and password (US: 1.1)
 
 > > 2.2 Create a logout function that changes the AuthState (US: 1.2)
 
 > Frontend Team:
-> > 2.1
+> > 2.1 Make the login page (US: 1.1)
+
+> > 2.2 Add the logout button (USL 1.2)
 
 3. User Acceptance Tasks
 
@@ -75,13 +75,19 @@ To differentiate from the previous project, the requirements were broken down in
 
 > > 2.5 Validate Email, FirstName,LastName,PhoneNum,IDNum,Dob (US: 1.1)
 
+> > 2.6 Add field for admin code (US: 1.2)
+
+> > 2.7 If admin code is correct, allow user to be an admin (US: 1.2)
+
 > Database Team:
 > > 2.1 Create a registration function with: f_name; l_name; id_num; id; role; dob; email; password; phone_number; likes; role; titles; questions; responses (US: 1.1)
 
 > > 2.2 Allocate the role position with values of -1 (banned); 0 (user) and 1 (moderator) when creating an account (US: 1.2)
 
 > Frontend Team:
-> > 2.1
+> > 2.1 Make registration page (US: 1.1)
+
+> > 2.2 Add Role tab on the main page (US: 1.2)
 
 3. User Acceptance Tasks
 
@@ -112,7 +118,9 @@ To differentiate from the previous project, the requirements were broken down in
 > > 2.3 Create a function that allows for a password change (US 1.2)
 
 > Frontend Team:
-> > 2.1
+> > 2.1 Make a page to change the account details (US 1.1)
+
+> > 2.2 Make a reset details page (US: 1.2)
 
 3. User Acceptance Tasks
 
@@ -133,7 +141,9 @@ This is one of the requirements that is specific to the front-end team, thus all
 2. Tasks:
 
 > Frontend Team:
-> > 2.1
+> > 2.1 Make user specific homepage (US: 1.1)
+
+> > 2.2 Add option to change page details on the homepage (US: 1.2)
 
 3. User Acceptance Tasks
 
