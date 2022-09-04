@@ -65,11 +65,9 @@ The reasons for our choice of making use of these languages can be simplified to
 7. Run by Google, thus we can incorporate a common platform into the app and can use their implemented analysis system.
 ### High-level Architecture Diagram ###
 
-
+![High_Level_Deployment_Diagram](https://user-images.githubusercontent.com/92608156/188315565-5be7ce19-b313-487b-b660-f009f077f245.PNG)
 ***
 ## 4+1 Architectural View Style ##
-
-![High_Level_Deployment_Diagram](https://user-images.githubusercontent.com/92608156/188315565-5be7ce19-b313-487b-b660-f009f077f245.PNG)
 
 This section will be constantly updated along with each sprint in order to display the current state of the architecture. As such, for now, the views will be very barebones as there have not been a large number of requirements from the client.
 
