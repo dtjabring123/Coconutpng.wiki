@@ -169,7 +169,8 @@ The following is the list of all the tasks that the members of each group accomp
 2) Setup circleci and codecov
 
 * Yoshailen
-
+1) Worked on validation.js,login.js,registration.js back end files
+2) Worked on integrating the front end pages with the back end files
 
 
 ### Front-End (Nelson) ###
