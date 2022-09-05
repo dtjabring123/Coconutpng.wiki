@@ -165,7 +165,8 @@ The following is the list of all the tasks that the members of each group accomp
 ### Back-End and Testing (Dylan and Yoshailen) ###
 
 * Dylan
-
+1) Wrote tests for validation.js
+2) Setup circleci and codecov
 
 * Yoshailen
 
