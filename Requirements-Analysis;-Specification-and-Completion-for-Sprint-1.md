@@ -174,3 +174,7 @@ The following is the list of all the tasks that the members of each group accomp
 ### Front-End (Nelson) ###
 
 * Nelson
+1) Created the login page
+2) Created Registration Page
+3) Created Profile Page
+4) Created Welcome Page
