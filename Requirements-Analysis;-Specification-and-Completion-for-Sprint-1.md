@@ -160,23 +160,26 @@ The following is the list of all the tasks that the members of each group accomp
 ### Database and Admin (Duran) ###
 
 * Duran
-
+1. Created Wiki
+2. Wrote System Architecture and Requirements Analysis; Specification and Completion for Sprint 1
+3. Created and formatted the database
+4. Wrote the database functions
 
 ### Back-End and Testing (Dylan and Yoshailen) ###
 
 * Dylan
-1) Wrote tests for validation.js
-2) Setup circleci and codecov
+1. Wrote tests for validation.js
+2. Setup circleci and codecov
 
 * Yoshailen
-1) Worked on validation.js,login.js,registration.js back end files
-2) Worked on integrating the front end pages with the back end files
+1. Worked on validation.js,login.js,registration.js back end files
+2. Worked on integrating the front end pages with the back end files
 
 
 ### Front-End (Nelson) ###
 
 * Nelson
-1) Created the login page
-2) Created Registration Page
-3) Created Profile Page
-4) Created Welcome Page
+1. Created the login page
+2. Created Registration Page
+3. Created Profile Page
+4. Created Welcome Page
