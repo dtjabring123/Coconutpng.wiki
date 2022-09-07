@@ -7,7 +7,7 @@ Requirements need to be documented; traceable; actionable and testable. Due to t
 As per instruction, as there are 4 members apart of this team, four requirements were given by the customer for this sprint:
 1. The user should be able to log in and log out
 2. A new user must be able to register and can choose a role, which if they have the rights to, can grant them unique priveledges
-3. The user should be able to change their account details
+3. The user should be able to change their password
 4. There should be a homepage that the user is taken to once they log in
 
 In the sprint planning, we decided to split the project into several categories, with each member of the team choosing which category they would like to be a part of. The list of the categories and the corresponding members (in numerical order of student number) is as follows:
