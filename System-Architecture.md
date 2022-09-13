@@ -130,7 +130,19 @@ The scenarios for this sprint are identical to the logical view, but just to sum
 
 ### Logical View ###
 
-Class Diagrams
+Class Diagrams:
+database_functions:
+![database_functions_class_diagram](https://user-images.githubusercontent.com/92608156/189871034-04a49bea-e998-4aa5-bd32-3f0074435177.PNG)
+
+login:
+![login_class_diagram](https://user-images.githubusercontent.com/92608156/189871059-f8961fdb-b793-451a-ab9b-c980923c6448.PNG)
+
+register:
+![registration_class_diagram](https://user-images.githubusercontent.com/92608156/189871086-4f37deaf-8356-419a-b6b3-9b9e78dd6f93.PNG)
+
+validation:
+![validation_class_diagram](https://user-images.githubusercontent.com/92608156/189871147-2773cb58-ebf1-47fd-a599-a1d8322b0b5e.PNG)
+
 
 State Diagrams:
 
