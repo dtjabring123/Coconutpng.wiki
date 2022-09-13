@@ -168,7 +168,7 @@ database_functions:
 ![database_functions_state_diagram5](https://user-images.githubusercontent.com/92608156/190010072-fc1f8222-c527-422d-813b-4bd48f7fe4fe.PNG)
 
 
-![database_functions_state_diagram6](https://user-images.githubusercontent.com/92608156/190010074-8f866132-9a80-4510-b2e9-4d0064b4d306.PNG)
+![database_functions_state_diagram6](https://user-images.githubusercontent.com/92608156/190010888-dfc809a8-f867-4c34-9b64-28d1168bc2ee.PNG)
 
 
 ![database_functions_state_diagram7](https://user-images.githubusercontent.com/92608156/190010077-b32f2d52-668a-4af1-8925-2a3cb1abe025.PNG)
