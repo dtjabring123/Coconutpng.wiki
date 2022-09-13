@@ -151,6 +151,35 @@ validation:
 
 State Diagrams:
 
+database_functions:
+
+![database_functions_state_diagram1](https://user-images.githubusercontent.com/92608156/190010059-a7e8e8bd-847a-43d6-a548-262729e19343.PNG)
+
+
+![database_functions_state_diagram2](https://user-images.githubusercontent.com/92608156/190010065-bc6c3b4e-2e18-4ed5-bc45-32963d519a49.PNG)
+
+
+![database_functions_state_diagram3](https://user-images.githubusercontent.com/92608156/190010067-3925f03e-947f-465c-a0d5-0cac69137124.PNG)
+
+
+![database_functions_state_diagram4](https://user-images.githubusercontent.com/92608156/190010069-6a9cc107-3fad-4349-a63d-87258692f53d.PNG)
+
+
+![database_functions_state_diagram5](https://user-images.githubusercontent.com/92608156/190010072-fc1f8222-c527-422d-813b-4bd48f7fe4fe.PNG)
+
+
+![database_functions_state_diagram6](https://user-images.githubusercontent.com/92608156/190010074-8f866132-9a80-4510-b2e9-4d0064b4d306.PNG)
+
+
+![database_functions_state_diagram7](https://user-images.githubusercontent.com/92608156/190010077-b32f2d52-668a-4af1-8925-2a3cb1abe025.PNG)
+
+
+![database_functions_state_diagram8](https://user-images.githubusercontent.com/92608156/190010078-6e8c112c-2575-4614-b80c-0ffb3186ab3e.PNG)
+
+
+![database_functions_state_diagram9](https://user-images.githubusercontent.com/92608156/190010080-e7bc4942-446f-48e4-b979-5f065205f3d5.PNG)
+
+
 
 ***
 
