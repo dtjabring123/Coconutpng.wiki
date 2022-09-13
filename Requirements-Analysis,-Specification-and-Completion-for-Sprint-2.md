@@ -2,7 +2,7 @@
 
 ## Requirements Analysis and Specification ##
 
-Requirements need to be documented; traceable; actionable and testable. Due to the past experience of our team members from the project in the previous semester as well as the tools (Trello and GitHub's continuous integration facilities) used, all four of these prerequisites were able to be met. It should be noted, that for this sprint, as the teams were split up and the back-end and testing teams were tasked with the tedious job of setting up the repository, the number of tests that were made was sub-optimal. As per the last sprint, we decided that we would have a dedicated member for just testing all the test cases. This person would be in contact with the other members of the database and the back-end team frequently in order to understand what unit and regression tests should be created.
+Requirements need to be documented; traceable; actionable and testable. Due to the experience of our team members from the project in the previous semester as well as the tools (Trello and GitHub's continuous integration facilities) used, all four of these prerequisites were able to be met. It should be noted, that for this sprint, as the teams were split up and the back-end and testing teams were tasked with the tedious job of setting up the repository, the number of tests made was sub-optimal. As per the last sprint, we decided that we would have a dedicated member for just testing all the test cases. This person would be in contact with the other database members and the back-end team frequently to understand what unit and regression tests should be created.
 
 As per instruction, as there are 4 members apart of this team, five requirements were given by the customer for this sprint:
 1. Register takes you to the homepage
@@ -31,7 +31,11 @@ This requirement is specific to the backend team, so all the tasks will be direc
 2. Tasks:
 
 > Backend Team:
-> >
+> > 2.1  Make function to transition page (US 1.1)
+
+> > 2.2 Call function when registration is success (US 1.1)
+
+> > 2.3 Make sure page transitions after the toast message is displayed long enough for the user to read (US 1.1)
 
 3. User Acceptance Tasks
 
@@ -48,15 +52,25 @@ This requirement has a user story (and acceptance task) that is only applicable 
 
 > 1.2 As a user, when I click on a question, I should be able to view the details of the question, so that I can interact with the responses around it
 
-> 1.3 As a user, when I click on a question, I should be able to do view the questions details, so that I can interact with the responses around it (Front and Back end specific)
+> 1.3 As a user, when I click on a question, I should be able to view the details of the question, so that I can interact with the responses around it (Front and Back end specific)
 
 2. Tasks:
 
 > Backend Team:
-> >
+> > 2.1 On page load, call the database method to fetch questions (All user stories)
+
+> > 2.2 Dynamically create question components that display fetched questions (All user stories)
 
 > Database Team:
-> >
+> > 2.1 Add a function that gets all the questions, but only their: Title, #Likes, Author, QuestionID (US: 1.2)
+
+> > 2.2 Add a function that will get the data of a question based on its id (US 1.2)
+
+> > 2.3 Add a getResponses and getComments function that will be called in getQuestion (US 1.2)
+
+> > 2.4 Add a getComments function that will get all the comments associated with a response (US: 1.2)
+
+> > 2.5 Find a way to get a question, its responses, and comments all together (US: 1.2)
 
 > Frontend Team:
 > > 
@@ -65,7 +79,7 @@ This requirement has a user story (and acceptance task) that is only applicable 
 
 > 3.1 Given that I am a user when I navigate to the homepage then all* the questions should be displayed (US: 1.1)
 
-> 3.2 Given that I am a user that is not registered/logged-in, when I navigate to the homepage, then I should be able to view all the questions and the responses (US 1.2)
+> 3.2 Given that I am a user that is not registered/logged in when I navigate to the homepage, then I should be able to view all the questions and the responses (US 1.2)
 
 > 3.3 Given that I am a user, when I click on a question then I will be redirected to a page that contains all information related to that question (US: 1.3)
 
@@ -82,10 +96,24 @@ This requirement has a user story (and acceptance task) that is only applicable 
 2. Tasks:
 
 > Backend Team:
-> >
+> > 2.1 Validate post details - none empty fields (All user stories)
+
+> > 2.2 Use database method to create question (US: 1.1)
+
+> > 2.3 Transition page back to main screen (All user stories)
+
+> > 2.4 Capture message from user input field (All user stories)
+
+> > 2.5 Call database method to add response (US: 1.2)
+
+> > 2.6 Refresh/ add response so user can see the change (US: 1.3)
 
 > Database Team:
-> > 
+> > 2.1 Add a function to post a question (US 1.1)
+
+> > 2.2 Add a function to add a response (US 1.2)
+
+> > 2.3 Add a function to add a comment (US 1.3)
 
 > Frontend Team:
 > >
@@ -108,10 +136,14 @@ This requirement has a user story (and acceptance task) that is only applicable 
 2. Tasks:
 
 > Backend Team:
-> > 
+> > 2.1 Get the ID of the response that is to be marked (US: 1.1)
+
+> > 2.2 Call database method (US: 1.1)
+
+> > 2.3 Refresh page/ locally update response (US: 1.1)
 
 > Database Team:
-> >
+> > 2.1 Add a function to change the boolean of isCorrect (US: 1.1)
 
 > Frontend Team:
 > >
@@ -134,10 +166,26 @@ Similar to requirement 2, there is a user story that is specific to the database
 2. Tasks:
 
 > Backend Team:
-> > 
+> > 2.1 Determine if the user has already voted for a response (US: 1.1)
+
+> > 2.2 Display appropriate sign (US: 1.1)
+
+> > 2.3 Check status of vote user wants to vote for/remove vote for (US: 1.1)
+
+> > 2.4 Call the appropriate database method (Both user stories)
+
+> > 2.5 Refresh page/ update upvote count for specific response (US: 1.2)
+
+> > 2.6 Call appropriate database function whenever sort is used (US: 1.2)
+
+> > 2.7 Display given list of responses (US: 1.2)
 
 > Database Team:
-> >
+> > 2.1 Add a liked function for responses (US: 1.1)
+
+> > 2.2 Add a function that sorts the order of the responses (US: 1.2)
+
+> > 2.3 For the above function, always search for the correct answer before returning the responses (US: 1.3)
 
 > Frontend Team:
 > >
@@ -147,7 +195,7 @@ Similar to requirement 2, there is a user story that is specific to the database
 
 > 3.2 Given that I am a user when I sort the responses then the new ordering of the responses should be displayed (US: 1.2)
 
-> 3.3 Given that I am a user, when I view a question and there is a reponse that is marked correct then it should be displayed as the first response, no matter the ordering (US: 1.3)
+> 3.3 Given that I am a user, when I view a question and there is a response that is marked correct then it should be displayed as the first response, no matter the ordering (US: 1.3)
 
 ***
 ## Completion ##
