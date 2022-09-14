@@ -205,6 +205,7 @@ validation:
 
 Component Diagram
 
+![component_diagram](https://user-images.githubusercontent.com/92608156/190256291-c29d9f66-0683-4654-a457-29a3b46f06ab.PNG)
 
 ***
 
