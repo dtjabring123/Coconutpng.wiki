@@ -212,11 +212,12 @@ Component Diagram
 
 Deployment Diagram
 
-
+![Deployment_Diagram](https://user-images.githubusercontent.com/92608156/190111237-02e75a99-174a-4044-9b05-f318ded3aed1.PNG)
 
 ### Process View ###
 Activity Diagram
 
+![Deployment_Diagram](https://user-images.githubusercontent.com/92608156/190111237-02e75a99-174a-4044-9b05-f318ded3aed1.PNG)
 
 
 Sequence Diagram
