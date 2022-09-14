@@ -180,6 +180,24 @@ database_functions:
 ![database_functions_state_diagram9](https://user-images.githubusercontent.com/92608156/190010080-e7bc4942-446f-48e4-b979-5f065205f3d5.PNG)
 
 
+login:
+
+![login_state_diagram](https://user-images.githubusercontent.com/92608156/190085791-631417c1-8499-410a-ae99-2586cad05d11.PNG)
+
+registration:
+
+![registration_state_diagram](https://user-images.githubusercontent.com/92608156/190085841-af4e5962-645b-4cd8-b5ce-3bfdb1cc3048.PNG)
+
+validation:
+
+![validation_state_diagram2](https://user-images.githubusercontent.com/92608156/190085885-bf103db1-8d32-4769-b4cd-8545d2db794e.PNG)
+
+![validation_state_diagram3](https://user-images.githubusercontent.com/92608156/190085889-8b49cca2-9199-4fb1-b7f3-c28a8e84f34b.PNG)
+
+![validation_state_diagram4](https://user-images.githubusercontent.com/92608156/190085891-1dc801d4-b3b5-4c14-917f-a0db5a2edf16.PNG)
+
+![validation_state_diagram1](https://user-images.githubusercontent.com/92608156/190085879-dfe461c9-0ff1-4253-b248-98ef0eea4930.PNG)
+
 
 ***
 
