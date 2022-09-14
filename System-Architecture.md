@@ -198,8 +198,6 @@ validation:
 
 ![validation_state_diagram4](https://user-images.githubusercontent.com/92608156/190085891-1dc801d4-b3b5-4c14-917f-a0db5a2edf16.PNG)
 
-![validation_state_diagram1](https://user-images.githubusercontent.com/92608156/190085879-dfe461c9-0ff1-4253-b248-98ef0eea4930.PNG)
-
 
 ***
 
