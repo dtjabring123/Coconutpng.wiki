@@ -69,10 +69,10 @@ The reasons for our choice of making use of these languages can be simplified to
 
 ## 4+1 Architectural View Style ##
 
-This section will be constantly updated along with each sprint in order to display the current state of the architecture. As such, for now, the views will be very barebones as there have not been a large number of requirements from the client.
+This section will be constantly updated along with each sprint in order to display the current state of the architecture. With the current sprint, the software solution is at a stage to be applicable to be a minimum viable product, and as such, there is a lot more that can be done to improve on it.
 
 ### Logical View ###
-This view concerns what a user will be able to experience when dealing with the software product. Currently, the main URL of the website directs the user to the login page. On this page, the user will be presented with the option to log in via their email and password. After logging in, they will be redirected to their homepage which will display their details. Should the user not have an account with the application, they will be able to click a button/link that will take them to the registration page. Upon entering this page, they will need to enter the following details in order to make an account:
+This view concerns what a user will be able to experience when dealing with the software product. Currently, the main URL of the website directs the user to the login page. On this page, the user will be presented with the option to log in via their email and password. After logging in, they will be redirected to their homepage which will display a brief overview of all the questions. Should the user not have an account with the application, they will be able to click a button/link that will take them to the registration page. Upon entering this page, they will need to enter the following details in order to make an account:
 
 1. First name
 2. Last name
@@ -83,16 +83,23 @@ This view concerns what a user will be able to experience when dealing with the 
 7. Password
 8. Confirm password (for redundancy checking)
 
-Upon entering the home page, the user can change their details if necessary. The only details that the user will be able to change are restricted to their names; password and phone number. In order to change these details, they would need to enter their id number (which will not be displayed on their home page) as a form of confirmation.
+Upon entering the home page, the user can change their details if necessary by navigating to their profile page via the nav bar. The only details that the user will be able to change are restricted to their names; password and phone number. In order to change these details, they would need to enter their id number (which will not be displayed on their home page) as a form of confirmation.
 
 To log out, there will be a hyperlink/button which the user can click to do so. After which, they will be redirected to the login page where they will need to log in once again.
 
+A user will then also be able to ask a question that will appear on the home page. To ask such a question they would have to enter a title and a description representing a question. Once a question has been asked, people can provide feedback by providing a response to the question by entering an answer to the question. Both questions and answers can be liked (liked/disliked or dis/like taken away) in order to provide feedback about the said piece of text. Users will also be able to sort the responses to questions in ascending and descending order based on date and number of likes. Finally, admin members and the author of a question will be able to mark a response as correct to indicate to the others that this is a valid solution.
+
 ### Development View ###
-This view is concerning the administrative side of the product from the programmer's point of view and is used to see the decomposition of the system into separate components. The presentation layer will be composed of multiple views, however, for the current state of the product, all these views will be identical as their unique functionality has not been integrated just as yet. The current sub-components included are:
+This view is concerning the administrative side of the product from the programmer's point of view and is used to see the decomposition of the system into separate components. The presentation layer will be composed of multiple views, however, for the current state of the product, all views beside the question view will be identical (this one allows admins and authors additional functionalities) as the rest of the role-specific functionality has not been integrated as of yet. The current sub-components included are:
 1. Logging into the user's account
 2. Registering as a user
 3. Logging out of the user's account
 4. Changing the user's details
+5. Viewing question/s
+6. Liking questions/responses
+7. Creating questions/responses/comments
+8. Getting responses/comments from the specific parent collection
+9. Marking responses that are correct (role specific)
 
 In order to accomplish this, the application layer will provide an interface with each of the subcomponents that allow those functions to be resolved. Each subcomponent in the user interface is connected to an applicable subcomponent within the application layer (controller and model) which will be responsible for implementing the functionality of what is presented to the user. These subcomponents will be the code itself. To keep track of all the changes in the data, a database was needed. The database itself will be split into multiple sub-components that will provide interfaces to all the subcomponents within the application layer component. It is important to see that the user interface has no direct path to the database through a single API. This is a strict rule to follow as we have closed layers in our architecture to ensure the database's security and this is a reason why the hybrid architecture was chosen as the MVC model allows for direct communication between the view and the model.
 
@@ -123,6 +130,11 @@ The scenarios for this sprint are identical to the logical view, but just to sum
 2. Register
 3. Log out
 4. Update User Details
+5. View question/s
+6. Like questions/responses
+7. Create questions/responses/comments
+8. Get responses/comments from the specific parent collection
+9. Mark response (role specific)
 
 ## UML Diagrams ##
 
