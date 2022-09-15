@@ -238,6 +238,8 @@ Activity Diagram
 
 Sequence Diagram
 
+![sequence_diagram](https://user-images.githubusercontent.com/92608156/190372978-18aeae2a-8055-42dc-8e66-6398e954929d.PNG)
+
 
 ***
 ### Scenarios ###
