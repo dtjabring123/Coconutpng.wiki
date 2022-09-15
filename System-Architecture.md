@@ -233,6 +233,7 @@ Deployment Diagram
 
 Activity Diagram
 
+![activity_diagram](https://user-images.githubusercontent.com/92608156/190357093-82c70248-6c12-4323-ada7-0335e0d6b525.PNG)
 
 
 Sequence Diagram
