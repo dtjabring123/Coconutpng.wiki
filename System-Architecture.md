@@ -110,6 +110,11 @@ This view is mainly(and is designed to be) used by system integrators for them t
 2. User registering
 3. User logging out
 4. User updating their details
+5. User viewing a specific question
+6. User adding a question/response/comment
+7. User sorting the responses
+8. User liking a question/response
+9. User marking a response as correct
 
 In these scenarios we can expect the following requests to be made from the back-end and their relevant responses to be received from the database:
 
@@ -117,6 +122,7 @@ In these scenarios we can expect the following requests to be made from the back
 2. User auth token is returned if their registration is successful
 3. A null auth token is returned by the database to let the back-end know that the user has signed out.
 4. All queries made to the database will return with a "success/failed" indicator to show the backend if the query was successful or not
+5. All successful queries to the database will return either a JSON or an array of JSONs of the requested entry/ies. This will then be used for post-production before being set to the view.
 
 Due to the separation of the tiers and using an MVC model, the workflow can be designed with the intent of being relatively simple. This would make debugging easier, and the code a lot more readable in terms of third or second-party individuals. Each of these subsystems that have its own workflow work asynchronously without the need to call upon or rely upon other systems. This makes the system quite self-explanatory and modularised resulting in a decrease in complexity and dependencies.
 
