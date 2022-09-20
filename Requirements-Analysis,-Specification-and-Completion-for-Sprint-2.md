@@ -217,6 +217,8 @@ The following is the list of all the tasks that the members of each group accomp
 *Dylan
 1) wrote tests for database_functions.js
 2) wrote tests for createQuestion.js
+3) wrote tests for login.js
+4) wrote tests for registration.js
 
 ### Front-End (Nelson) ###
 
