@@ -219,3 +219,6 @@ The following is the list of all the tasks that the members of each group accomp
 ### Front-End (Nelson) ###
 
 * Nelson
+1) Make the homepage dynamically display questions
+2) Designed the Ask Question Page that allows the user to ask question
+3) Designed Question Details Page that has the full details of an asked question
