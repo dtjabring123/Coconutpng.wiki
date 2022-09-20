@@ -207,14 +207,16 @@ The following is the list of all the tasks that the members of each group accomp
 * Duran
 
 
-### Back-End and Testing (Yoshailen and Testing) ###
-
-* Dylan
-
+### Back-End (Yoshailen) ###
 
 * Yoshailen
 
 
+### Testing (Dylan) ###
+
+*Dylan
+1) wrote tests for database_functions.js
+2) wrote tests for createQuestion.js
 
 ### Front-End (Nelson) ###
 
