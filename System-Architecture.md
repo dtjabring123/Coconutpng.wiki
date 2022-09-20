@@ -166,6 +166,10 @@ validation:
 
 ![validation_class_diagram](https://user-images.githubusercontent.com/92608156/189871147-2773cb58-ebf1-47fd-a599-a1d8322b0b5e.PNG)
 
+create_question:
+
+![create_question_class_diagram](https://user-images.githubusercontent.com/92608156/191354335-dab4b41b-2fbc-43a1-8eca-6c02b7773dd2.PNG)
+
 
 State Diagrams:
 
@@ -215,6 +219,10 @@ validation:
 ![validation_state_diagram3](https://user-images.githubusercontent.com/92608156/190085889-8b49cca2-9199-4fb1-b7f3-c28a8e84f34b.PNG)
 
 ![validation_state_diagram4](https://user-images.githubusercontent.com/92608156/190085891-1dc801d4-b3b5-4c14-917f-a0db5a2edf16.PNG)
+
+create_question:
+
+![create_question_state_diagram](https://user-images.githubusercontent.com/92608156/191354447-c6be3b88-fb82-4c27-830f-421f6d61654c.PNG)
 
 
 ***
