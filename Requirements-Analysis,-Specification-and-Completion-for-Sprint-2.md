@@ -73,7 +73,7 @@ This requirement has a user story (and acceptance task) that is only applicable 
 > > 2.5 Find a way to get a question, its responses, and comments all together (US: 1.2)
 
 > Frontend Team:
-> > 
+> > 2.1 Build the homepage such that it displays questions asked by the users (all user stories)
 
 3. User Acceptance Tasks
 
@@ -116,7 +116,7 @@ This requirement has a user story (and acceptance task) that is only applicable 
 > > 2.3 Add a function to add a comment (US 1.3)
 
 > Frontend Team:
-> >
+> > 2.1 Build page that allows user to ask question (all user stories)
 
 3. User Acceptance Tasks
 
@@ -146,7 +146,7 @@ This requirement has a user story (and acceptance task) that is only applicable 
 > > 2.1 Add a function to change the boolean of isCorrect (US: 1.1)
 
 > Frontend Team:
-> >
+> > 2.1 build a component for that allows the admin/ questions to mark answer as correct (US 1.1)
 
 3. User Acceptance Tasks
 
@@ -188,7 +188,7 @@ Similar to requirement 2, there is a user story that is specific to the database
 > > 2.3 For the above function, always search for the correct answer before returning the responses (US: 1.3)
 
 > Frontend Team:
-> >
+> > 2.1 build a voting system (US: 1.1)
 
 3. User Acceptance Tasks
 > 3.1 Given that I am a logged-in user when I vote for a response then the vote number change should be recorded (US: 1.1)
@@ -205,6 +205,10 @@ The following is the list of all the tasks that the members of each group accomp
 ### Database and Admin (Duran) ###
 
 * Duran
+1) Created database functions to incorporate the voting system, the marking system, the ordering system as well as the creation system
+2) Created the 'Requirements Analysis, Specification and Completion for Sprint 2' document
+3) Created the proof of scrum document
+4) Updated the System Architecture such that it included all the diagrams that were specified by Tamlin (emailed him for clarification)
 
 
 ### Back-End (Yoshailen) ###
