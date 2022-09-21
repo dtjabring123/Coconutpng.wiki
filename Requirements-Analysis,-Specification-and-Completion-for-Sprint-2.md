@@ -210,7 +210,17 @@ The following is the list of all the tasks that the members of each group accomp
 ### Back-End (Yoshailen) ###
 
 * Yoshailen
-
+1) made the registration page transfer to the homepage if registration is successful
+2) made the homepage dynamically load questions 
+3) made createQuestion.js that validates if a user's question is in the correct format
+4) made createQuestion.jsx page where the user can ask a question
+5) made question_block.js component that contains the basic details of a question for display in the homepage
+6) made question_block.js page load questionInfo.js page and pass that particular question_block's question_id to questionInfo.js
+7) made questionInfo.js page that receives a question_id from the homepage and loads that question's details
+8) made questionInfo.js page dynamically load responses for a specific question
+9) made response_block.js component that contains the details about a response for a particular question, this is displayed in questionInfo.js
+10) implemented the user being able to give a response for a particular question
+11) implemented the user being able to like a response or question
 
 ### Testing (Dylan) ###
 
